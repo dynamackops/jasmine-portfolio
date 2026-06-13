@@ -90,6 +90,27 @@ export default function Write({ goTo }) {
         </div>
       </section>
 
+      <section className="animated-section fade-up">
+        <p className="section-label">Animated worlds</p>
+        <h2 className="books-title">Animated Series</h2>
+        <div className="books-grid animated-grid">
+          <div className="book-card fade-up">
+            <span className="book-badge"><span className="book-badge-dot"></span>Live</span>
+            <h3 className="book-title">Berry the Bear</h3>
+            <span className="book-type">AI Animation · PMDD Awareness · Character Design</span>
+            <p className="book-desc">Berry the Bear is an original animated awareness series built to make women's health — specifically PMDD — accessible, visible, and felt. The series is educational by design and emotional by nature.</p>
+            <a href="https://www.instagram.com/astold.byjasmine/" target="_blank" rel="noreferrer" className="book-notify">Watch the series →</a>
+          </div>
+          <div className="book-card fade-up" style={{ transitionDelay: '.1s' }}>
+            <span className="book-badge"><span className="book-badge-dot"></span>Live</span>
+            <h3 className="book-title">The Alien & The Monster</h3>
+            <span className="book-type">AI Animation · Original Poetry · Fantasy Narrative</span>
+            <p className="book-desc">A woman who has felt like an alien her whole life. A man so cold he forgot he was human. Somehow together they exist in a universe entirely their own. This series weaves original poetry into cinematic AI animation — every episode builds the world, every line of verse builds the characters. Scene continuity. Visual identity. A story that actually goes somewhere.</p>
+            <a href="https://www.instagram.com/astold.byjasmine/" target="_blank" rel="noreferrer" className="book-notify">Watch the series →</a>
+          </div>
+        </div>
+      </section>
+
       <section className="quote-section fade-up">
         <div className="quote-inner">
           <span className="quote-mark">&ldquo;</span>

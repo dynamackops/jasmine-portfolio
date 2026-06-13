@@ -27,70 +27,65 @@ export default function Work({ goTo }) {
         <p className="section-label">What I do</p>
         <h2 className="section-title">Services</h2>
         <div className="services-grid">
-          <div className="service-card active fade-up">
-            <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
-            <h3 className="service-name">AI Automation & Workflows</h3>
-            <p className="service-desc">I design and build custom automation systems that eliminate the manual work stealing hours from your week. Your platforms talk to each other. Your data flows without you touching it. Your business runs smarter.</p>
-            <div className="service-tags">
-              <span className="service-tag">n8n</span>
-              <span className="service-tag">Zapier</span>
-              <span className="service-tag">Zoho Flow</span>
-              <span className="service-tag">API Integration</span>
-              <span className="service-tag">Supabase</span>
-            </div>
-          </div>
-          <div className="service-card active fade-up" style={{ transitionDelay: '.1s' }}>
-            <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
-            <h3 className="service-name">Fractional Ops & Business Systems</h3>
-            <p className="service-desc">I embed as your operations partner — no long onboarding, no jargon, no wasted time. I audit what's broken, build what's missing, document everything, and leave your team stronger than I found them.</p>
-            <div className="service-tags">
-              <span className="service-tag">SOPs</span>
-              <span className="service-tag">CRM</span>
-              <span className="service-tag">ClickUp</span>
-              <span className="service-tag">QuickBooks</span>
-              <span className="service-tag">Zoho CRM</span>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <section className="services fade-up" style={{ borderTop: '1px solid var(--border)' }}>
-        <p className="section-label">What I build</p>
-        <h2 className="section-title">Apps & Custom Tools</h2>
-        <div className="services-grid">
           <div className="service-card active fade-up">
             <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
-            <h3 className="service-name">AI-Powered Web Apps</h3>
-            <p className="service-desc">I build lightweight, custom web apps powered by Claude and other LLMs. No bloated SaaS subscriptions — just tools built exactly for your workflow.</p>
+            <h3 className="service-name">AI Creative Production</h3>
+            <p className="service-desc">Illustrated content, visual storytelling, book covers, brand imagery — built with a consistent aesthetic language across every piece. This is what intentional AI prompting looks like at a professional level. Not random generations. A cohesive visual world.</p>
             <div className="service-tags">
-              <span className="service-tag">React</span>
-              <span className="service-tag">Next.js</span>
-              <span className="service-tag">Claude API</span>
-              <span className="service-tag">Supabase</span>
+              <span className="service-tag">Midjourney</span>
+              <span className="service-tag">ChatGPT</span>
+              <span className="service-tag">Visual Identity</span>
+              <span className="service-tag">Book Illustration</span>
+              <span className="service-tag">Replicate</span>
+              <span className="service-tag">AI Direction</span>
             </div>
           </div>
+
           <div className="service-card active fade-up" style={{ transitionDelay: '.1s' }}>
             <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
-            <h3 className="service-name">Internal Dashboards & Portals</h3>
-            <p className="service-desc">Custom dashboards your team will actually use. Connected to your real data, branded to your business.</p>
+            <h3 className="service-name">Animated Brand Universes</h3>
+            <p className="service-desc">Original characters, animated content series, brand mascots brought to life. I built a 9-character universe from scratch — each one representing a phase of the hormonal cycle — using a full mobile AI animation pipeline. I can build yours.</p>
             <div className="service-tags">
-              <span className="service-tag">Airtable</span>
-              <span className="service-tag">Notion API</span>
-              <span className="service-tag">Supabase</span>
-              <span className="service-tag">Tailwind</span>
+              <span className="service-tag">Higgsfield AI</span>
+              <span className="service-tag">Kling AI</span>
+              <span className="service-tag">CapCut</span>
+              <span className="service-tag">Character Design</span>
+              <span className="service-tag">Brand Animation</span>
+              <span className="service-tag">Wan AI</span>
             </div>
           </div>
+
           <div className="service-card active fade-up" style={{ transitionDelay: '.2s' }}>
             <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
-            <h3 className="service-name">Automation UIs</h3>
-            <p className="service-desc">Front-ends that sit on top of your automations so non-technical teammates can trigger and manage workflows themselves.</p>
+            <h3 className="service-name">AI-Powered App Builds</h3>
+            <p className="service-desc">Web apps with AI baked in — smart interfaces, real functionality, shipped fast. I built Signl Cycle from scratch: full-stack, user auth, Supabase database, AI pattern detection, clinical PDF export. That's the benchmark. Your idea gets the same treatment.</p>
             <div className="service-tags">
-              <span className="service-tag">n8n</span>
-              <span className="service-tag">Zapier</span>
-              <span className="service-tag">Webhooks</span>
               <span className="service-tag">React</span>
+              <span className="service-tag">Vite</span>
+              <span className="service-tag">Supabase</span>
+              <span className="service-tag">Anthropic API</span>
+              <span className="service-tag">Netlify</span>
+              <span className="service-tag">ElevenLabs</span>
+              <span className="service-tag">Web Speech API</span>
             </div>
           </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '.3s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Available now</span>
+            <h3 className="service-name">Automation & Ops</h3>
+            <p className="service-desc">Workflows, systems, and automations for businesses that need their backend to actually work. This is the quiet superpower behind everything else I do — and it's available as a standalone service too.</p>
+            <div className="service-tags">
+              <span className="service-tag">n8n</span>
+              <span className="service-tag">Make.com</span>
+              <span className="service-tag">Zoho CRM</span>
+              <span className="service-tag">Google Sheets</span>
+              <span className="service-tag">ClickUp</span>
+              <span className="service-tag">Zapier</span>
+              <span className="service-tag">Gmail API</span>
+            </div>
+          </div>
+
         </div>
       </section>
 
@@ -109,7 +104,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">Supabase</span>
               <span className="service-tag">Claude API</span>
             </div>
-            <a href="https://signlcycle.netlify.app" target="_blank" rel="noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '1.25rem', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--green)', textDecoration: 'none' }}>View project →</a>
+            <a href="https://signlcycle.netlify.app" target="_blank" rel="noreferrer" className="project-link">View project →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.1s' }}>
@@ -123,7 +118,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">Stripe</span>
               <span className="service-tag">Netlify</span>
             </div>
-            <a href="http://letscreaite.netlify.app" target="_blank" rel="noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '1.25rem', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--green)', textDecoration: 'none' }}>View project →</a>
+            <a href="http://letscreaite.netlify.app" target="_blank" rel="noreferrer" className="project-link">View project →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.2s' }}>
@@ -134,29 +129,35 @@ export default function Work({ goTo }) {
               <span className="service-tag">Base44</span>
               <span className="service-tag">Built in Public</span>
             </div>
-            <a href="https://orbit-cloud-leap.base44.app" target="_blank" rel="noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '1.25rem', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--green)', textDecoration: 'none' }}>View project →</a>
+            <a href="https://orbit-cloud-leap.base44.app" target="_blank" rel="noreferrer" className="project-link">View project →</a>
           </div>
 
-          <div className="service-card coming fade-up" style={{ transitionDelay: '.3s' }}>
-            <span className="service-badge badge-soon"><span className="badge-dot"></span>In development</span>
-            <h3 className="service-name">Bear</h3>
-            <p className="service-desc">Original AI-animated health education series using generative video tools to make premenstrual disorder education accessible and engaging. Character-consistent, mission-driven storytelling.</p>
+          <div className="service-card active fade-up" style={{ transitionDelay: '.3s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <h3 className="service-name">Berry the Bear</h3>
+            <p className="service-desc">An original AI-animated awareness series built to make PMDD visible, accessible, and felt. Each character represents a different phase — educational by design, emotional by nature.</p>
             <div className="service-tags">
               <span className="service-tag">Kling AI</span>
               <span className="service-tag">Wan AI</span>
-              <span className="service-tag">Replicate</span>
+              <span className="service-tag">Higgsfield AI</span>
+              <span className="service-tag">CapCut</span>
+              <span className="service-tag">PMDD Awareness</span>
             </div>
+            <a href="https://www.instagram.com/astold.byjasmine/" target="_blank" rel="noreferrer" className="project-link">Watch the series →</a>
           </div>
 
-          <div className="service-card coming fade-up" style={{ transitionDelay: '.4s' }}>
-            <span className="service-badge badge-soon"><span className="badge-dot"></span>In development</span>
+          <div className="service-card active fade-up" style={{ transitionDelay: '.4s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
             <h3 className="service-name">The Alien & The Monster</h3>
-            <p className="service-desc">Original AI-animated narrative series — character development, scene continuity, and visual world-building across genres. Shows the full range of generative video direction.</p>
+            <p className="service-desc">A woman who has felt like an alien her whole life. A man so cold he forgot he was human. Together they exist in a universe entirely their own. Original poetry woven into cinematic AI animation — scene continuity and visual identity maintained across every episode.</p>
             <div className="service-tags">
               <span className="service-tag">Kling AI</span>
               <span className="service-tag">Wan AI</span>
               <span className="service-tag">Replicate</span>
+              <span className="service-tag">AI Direction</span>
+              <span className="service-tag">Original Poetry</span>
             </div>
+            <a href="https://www.instagram.com/astold.byjasmine/" target="_blank" rel="noreferrer" className="project-link">Watch the series →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.5s' }}>
@@ -171,25 +172,54 @@ export default function Work({ goTo }) {
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.6s' }}>
-            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
-            <h3 className="service-name">Job Search Digest</h3>
-            <p className="service-desc">End-to-end automated job pipeline — scrapes listings, AI-scores each one for fit, logs results to Google Sheets, and delivers a daily digest to Gmail. Fully hands-off.</p>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <h3 className="service-name">Cosmo — AI Voice Agent</h3>
+            <p className="service-desc">Built in 3 days from pure problem-solving. Cosmo is a multimodal AI voice agent with a retro console UI — it listens, thinks, speaks, and remembers. Powered by n8n routing, Groq/Llama for inference, ElevenLabs for voice, and Supabase for persistent memory. Proof of concept. Proof of taste.</p>
             <div className="service-tags">
               <span className="service-tag">n8n</span>
               <span className="service-tag">Groq / Llama</span>
-              <span className="service-tag">Google Sheets</span>
-              <span className="service-tag">Gmail API</span>
+              <span className="service-tag">ElevenLabs</span>
+              <span className="service-tag">Supabase</span>
+              <span className="service-tag">Web Speech API</span>
+              <span className="service-tag">Netlify</span>
             </div>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.7s' }}>
             <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
-            <h3 className="service-name">Cold Outreach & Follow-up System</h3>
-            <p className="service-desc">Multi-stage outreach automation that tracks prospect status in ClickUp, triggers follow-up sequences based on response state, and keeps the pipeline moving without manual chasing.</p>
+            <h3 className="service-name">Job Scout — Daily Job Digest</h3>
+            <p className="service-desc">Automated job search pipeline that runs every morning at 9am. Pulls from multiple remote job boards, scores each listing with Groq AI against a custom profile, filters by match score, and delivers a clean HTML digest to the inbox. Zero manual effort after setup.</p>
             <div className="service-tags">
               <span className="service-tag">n8n</span>
+              <span className="service-tag">Groq / Llama</span>
+              <span className="service-tag">Gmail API</span>
+              <span className="service-tag">RemoteOK</span>
+              <span className="service-tag">Jobicy</span>
+            </div>
+          </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '.8s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
+            <h3 className="service-name">AI Outbound Lead Pipeline</h3>
+            <p className="service-desc">Paste in a business URL and this pipeline does the rest. Jina AI reads the page, Groq generates a tailored outreach angle, the result lands in ClickUp and triggers a Gmail notification. Hours of manual research replaced by one input.</p>
+            <div className="service-tags">
+              <span className="service-tag">n8n</span>
+              <span className="service-tag">Groq</span>
+              <span className="service-tag">Jina AI</span>
               <span className="service-tag">ClickUp</span>
               <span className="service-tag">Gmail API</span>
+            </div>
+          </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '.9s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
+            <h3 className="service-name">L2 Order Tracking Automation</h3>
+            <p className="service-desc">Shipment invoices get buried in inboxes. This workflow catches every forwarded carrier email, extracts data from the PDF, creates a tracking task in ClickUp, and attaches the original document. Nothing slips. Follow-up happens on time, every time.</p>
+            <div className="service-tags">
+              <span className="service-tag">n8n</span>
+              <span className="service-tag">Gmail API</span>
+              <span className="service-tag">ClickUp</span>
+              <span className="service-tag">PDF Parsing</span>
             </div>
           </div>
 

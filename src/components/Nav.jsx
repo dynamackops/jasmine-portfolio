@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
 
 const NAV_CONFIGS = {
-  work:   { color: 'green', text: 'Book a strategy session →', href: 'https://docs.google.com/forms/d/e/1FAIpQLSftRngfQ-IXqGqEDQP0GEWVemzxM9OpMB05Q-qyzlXGX_dWkg/viewform?usp=header' },
-  give:   { color: 'amber', text: 'Visit Macknificient →', href: 'https://mackworldinc.org' },
-  create: { color: 'terra', text: 'Work with me →', scrollTo: 'create-ugc' },
-  write:  { color: 'mauve', text: 'Read on Substack →', href: 'https://jazzygmack.substack.com' },
+  work:   { color: 'green', text: 'Book a strategy session →', mobileText: 'Book →', href: 'https://docs.google.com/forms/d/e/1FAIpQLSftRngfQ-IXqGqEDQP0GEWVemzxM9OpMB05Q-qyzlXGX_dWkg/viewform?usp=header' },
+  give:   { color: 'amber', text: 'Visit Macknificient →', mobileText: 'Visit →', href: 'https://mackworldinc.org' },
+  create: { color: 'terra', text: 'Work with me →', mobileText: 'Work with me →', scrollTo: 'create-ugc' },
+  write:  { color: 'mauve', text: 'Read on Substack →', mobileText: 'Substack →', href: 'https://jazzygmack.substack.com' },
 }
 
 const navBtnStyle = {
@@ -31,23 +31,22 @@ export default function Nav({ page, goTo }) {
     <nav ref={navRef} id="main-nav">
       <button className="nav-logo" onClick={() => goTo('hub')}>Jasmine Mack</button>
       <div id="nav-right">
-        {page === 'hub' ? (
-          <ul className="nav-links" id="hub-nav-links">
-            <li><button onClick={() => document.getElementById('hub-rooms')?.scrollIntoView({ behavior: 'smooth' })} style={navBtnStyle}>Rooms</button></li>
-            <li><button onClick={() => goTo('work')} style={navBtnStyle}>Work with me</button></li>
-            <li><button onClick={() => goTo('write')} style={navBtnStyle}>Writing</button></li>
-            <li><button onClick={() => document.getElementById('hub-contact')?.scrollIntoView({ behavior: 'smooth' })} style={navBtnStyle}>Contact</button></li>
-          </ul>
-        ) : (
-          <>
-            <button className="nav-back-btn" onClick={() => goTo('hub')}>← Back to the entrance</button>
-            {cfg?.href ? (
-              <a href={cfg.href} target="_blank" rel="noreferrer" className={`nav-cta-btn ${cfg.color}`}>{cfg.text}</a>
-            ) : cfg?.scrollTo ? (
-              <button onClick={() => document.getElementById(cfg.scrollTo)?.scrollIntoView({ behavior: 'smooth' })} className={`nav-cta-btn ${cfg.color}`}>{cfg.text}</button>
-            ) : null}
-          </>
-        )}
+        <button className="nav-back-btn" onClick={() => goTo('hub')}>
+          <span className="nav-text-full">← Back to the entrance</span>
+          <span className="nav-text-short">← Back</span>
+        </button>
+        <a href="https://github.com/dynamackops" target="_blank" rel="noreferrer" className="nav-follow">GitHub</a>
+        {cfg?.href ? (
+          <a href={cfg.href} target="_blank" rel="noreferrer" className={`nav-cta-btn ${cfg.color}`}>
+            <span className="nav-text-full">{cfg.text}</span>
+            <span className="nav-text-short">{cfg.mobileText || cfg.text}</span>
+          </a>
+        ) : cfg?.scrollTo ? (
+          <button onClick={() => document.getElementById(cfg.scrollTo)?.scrollIntoView({ behavior: 'smooth' })} className={`nav-cta-btn ${cfg.color}`}>
+            <span className="nav-text-full">{cfg.text}</span>
+            <span className="nav-text-short">{cfg.mobileText || cfg.text}</span>
+          </button>
+        ) : null}
       </div>
     </nav>
   )
