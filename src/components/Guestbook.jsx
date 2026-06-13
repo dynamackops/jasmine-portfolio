@@ -49,14 +49,11 @@ export default function Guestbook({ onClose }) {
       timestamp: new Date().toISOString(),
     }
     try {
-      const url = import.meta.env.VITE_GUESTBOOK_WEBHOOK_URL
-      if (url && url !== 'placeholder') {
-        await fetch(url, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        })
-      }
+      await fetch('/.netlify/functions/guestbook', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
     } catch (_) {}
     setSubmitted(true)
   }
