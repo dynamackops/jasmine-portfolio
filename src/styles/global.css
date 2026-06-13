@@ -1084,6 +1084,9 @@ footer { border-top: 1px solid var(--border); padding: 2rem 3.5rem; display: fle
   #page-work .fit-section { grid-template-columns: 1fr; gap: 2rem; }
   #page-work .steps-grid { grid-template-columns: repeat(2, 1fr); }
 
+  /* Hide mail badge on mobile — hotspot itself is the trigger */
+  .mail-badge { display: none; }
+
   /* Landing door labels */
   .door-label { font-size: 10px; padding: 3px 8px; }
 

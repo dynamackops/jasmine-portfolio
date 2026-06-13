@@ -110,7 +110,7 @@ export default function Landing({ goTo, initialPhase = 'zoom' }) {
             <div
               className="hotspot front-door-hotspot"
               style={isMobile
-                ? { left: '38%', top: '50%', width: '24%', height: '38%' }
+                ? { left: '52%', top: '48%', width: '22%', height: '40%' }
                 : { left: '52%', top: '38%', width: '18%', height: '50%' }}
               onClick={() => transitionTo('interior')}
             />
@@ -118,7 +118,7 @@ export default function Landing({ goTo, initialPhase = 'zoom' }) {
             <div
               className="hotspot"
               style={isMobile
-                ? { left: '5%', top: '35%', width: '32%', height: '30%' }
+                ? { left: '8%', top: '38%', width: '28%', height: '28%' }
                 : { left: '25%', top: '32%', width: '18%', height: '35%' }}
               onClick={() => setShowAbout(true)}
             />
@@ -126,7 +126,7 @@ export default function Landing({ goTo, initialPhase = 'zoom' }) {
             <div
               className="hotspot mailbox-hotspot"
               style={isMobile
-                ? { left: '68%', top: '65%', width: '16%', height: '18%' }
+                ? { left: '75%', top: '68%', width: '18%', height: '16%' }
                 : { left: '72%', top: '62%', width: '11%', height: '22%' }}
               onClick={() => setShowGuestbook(true)}
             >
