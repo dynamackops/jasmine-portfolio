@@ -243,13 +243,12 @@ export default function Work({ goTo }) {
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.9s' }}>
             <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
-            <h3 className="service-name">L2 Order Tracking Automation</h3>
-            <p className="service-desc">Shipment invoices get buried in inboxes. This workflow catches every forwarded carrier email, extracts data from the PDF, creates a tracking task in ClickUp, and attaches the original document. Nothing slips. Follow-up happens on time, every time.</p>
+            <h3 className="service-name">Shipment Tracker</h3>
+            <p className="service-desc">Shipment tracking automation with CRM-independent memory — every shipment stays tracked and followed up on time, with no external CRM required. Nothing slips.</p>
             <div className="service-tags">
               <span className="service-tag">n8n</span>
-              <span className="service-tag">Gmail API</span>
+              <span className="service-tag">ScrapingBee</span>
               <span className="service-tag">ClickUp</span>
-              <span className="service-tag">PDF Parsing</span>
             </div>
           </div>
 
