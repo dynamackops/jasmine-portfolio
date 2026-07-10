@@ -96,6 +96,35 @@ export default function Work({ goTo }) {
 
           <div className="service-card active fade-up">
             <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <h3 className="service-name">Interactive Portfolio</h3>
+            <p className="service-desc">Cinematic galaxy-house landing experience with an interactive guestbook — the portfolio you're exploring right now.</p>
+            <div className="service-tags">
+              <span className="service-tag">React</span>
+              <span className="service-tag">Vite</span>
+              <span className="service-tag">Netlify Functions</span>
+              <span className="service-tag">n8n</span>
+              <span className="service-tag">ChatGPT</span>
+            </div>
+            <a href="https://jasminemack.netlify.app" target="_blank" rel="noreferrer" className="project-link">View Portfolio →</a>
+          </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '.1s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <h3 className="service-name">My Little Bot</h3>
+            <p className="service-desc">No-code AI companion bot builder with a community marketplace — design, customize, and share your own bots.</p>
+            <div className="service-tags">
+              <span className="service-tag">React</span>
+              <span className="service-tag">TypeScript</span>
+              <span className="service-tag">Supabase</span>
+              <span className="service-tag">ElevenLabs</span>
+              <span className="service-tag">Stripe</span>
+              <span className="service-tag">Claude API</span>
+            </div>
+            <a href="https://mylittlebot.netlify.app" target="_blank" rel="noreferrer" className="project-link">Build a Bot →</a>
+          </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '.2s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
             <h3 className="service-name">Signl Cycle</h3>
             <p className="service-desc">AI-powered women's health app with custom symptom tracking, pattern analysis, and clinical report generation. Full-stack independent build from concept to deployment.</p>
             <div className="service-tags">
@@ -104,7 +133,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">Supabase</span>
               <span className="service-tag">Claude API</span>
             </div>
-            <a href="https://signlcycle.netlify.app" target="_blank" rel="noreferrer" className="project-link">View project →</a>
+            <a href="https://signlcycle.netlify.app" target="_blank" rel="noreferrer" className="project-link">Track Your Cycle →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.1s' }}>
@@ -118,7 +147,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">Stripe</span>
               <span className="service-tag">Netlify</span>
             </div>
-            <a href="http://letscreaite.netlify.app" target="_blank" rel="noreferrer" className="project-link">View project →</a>
+            <a href="https://letscreaite.netlify.app" target="_blank" rel="noreferrer" className="project-link">Start Writing →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.2s' }}>
@@ -133,7 +162,7 @@ export default function Work({ goTo }) {
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.3s' }}>
-            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
             <h3 className="service-name">Berry the Bear</h3>
             <p className="service-desc">An original AI-animated awareness series built to make PMDD visible, accessible, and felt. Each character represents a different phase — educational by design, emotional by nature.</p>
             <div className="service-tags">
@@ -143,7 +172,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">CapCut</span>
               <span className="service-tag">PMDD Awareness</span>
             </div>
-            <a href="https://www.instagram.com/astold.byjasmine/" target="_blank" rel="noreferrer" className="project-link">Watch the series →</a>
+            <a href="https://www.instagram.com/reel/DZCwGKkRM-8" target="_blank" rel="noreferrer" className="project-link">Watch Episode →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.4s' }}>
@@ -172,7 +201,7 @@ export default function Work({ goTo }) {
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.6s' }}>
-            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Active</span>
             <h3 className="service-name">Cosmo — AI Voice Agent</h3>
             <p className="service-desc">Built in 3 days from pure problem-solving. Cosmo is a multimodal AI voice agent with a retro console UI — it listens, thinks, speaks, and remembers. Powered by n8n routing, Groq/Llama for inference, ElevenLabs for voice, and Supabase for persistent memory. Proof of concept. Proof of taste.</p>
             <div className="service-tags">
@@ -183,6 +212,7 @@ export default function Work({ goTo }) {
               <span className="service-tag">Web Speech API</span>
               <span className="service-tag">Netlify</span>
             </div>
+            <a href="https://www.instagram.com/reel/DZfHudqx1jf" target="_blank" rel="noreferrer" className="project-link">Watch Demo →</a>
           </div>
 
           <div className="service-card active fade-up" style={{ transitionDelay: '.7s' }}>
@@ -221,6 +251,13 @@ export default function Work({ goTo }) {
               <span className="service-tag">ClickUp</span>
               <span className="service-tag">PDF Parsing</span>
             </div>
+          </div>
+
+          <div className="service-card active fade-up" style={{ transitionDelay: '1s' }}>
+            <span className="service-badge badge-live"><span className="badge-dot"></span>Live</span>
+            <h3 className="service-name">Dynamack Services</h3>
+            <p className="service-desc">Services overview and booking page — an at-a-glance look at how to work with me and what I offer.</p>
+            <a href="https://dynamackops.tiiny.site" target="_blank" rel="noreferrer" className="project-link">View Services →</a>
           </div>
 
         </div>
